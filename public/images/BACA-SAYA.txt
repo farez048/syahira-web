@@ -1,0 +1,10 @@
+Taruh foto di folder ini dengan nama:
+foto-utama-1.jpg
+foto-utama-2.jpg
+foto-utama-3.jpg
+foto-detailing.jpg
+foto-coating-body-kaca.jpg
+foto-coating-kaca.jpg
+foto-anti-karat.jpg
+sebelum.jpg
+sesudah.jpg
