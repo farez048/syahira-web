@@ -7,6 +7,7 @@ curtain.className = 'page-curtain';
 curtain.setAttribute('aria-hidden', 'true');
 curtain.innerHTML = '<div class="curtain-brand">SYAHIRA</div><div class="curtain-line"><span></span></div>';
 document.body.appendChild(curtain);
+curtain.classList.add('curtain-cover');
 
 tabs.forEach((tab, index) => {
   tab.addEventListener('click', () => {
