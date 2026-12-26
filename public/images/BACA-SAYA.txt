@@ -1,10 +1,11 @@
-Taruh foto di folder ini dengan nama:
-foto-utama-1.jpg
-foto-utama-2.jpg
-foto-utama-3.jpg
-foto-detailing.jpg
-foto-coating-body-kaca.jpg
-foto-coating-kaca.jpg
-foto-anti-karat.jpg
-sebelum.jpg
-sesudah.jpg
+Foto konten resmi Syahira:
+foto-utama-1.webp
+foto-utama-2.webp
+foto-detailing.webp
+foto-coating-body-kaca.webp
+foto-coating-kaca.webp
+foto-anti-karat.webp
+galeri-1.webp
+galeri-2.webp
+galeri-3.webp
+galeri-4.webp
