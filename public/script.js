@@ -44,6 +44,11 @@ const revealPage = () => {
   window.setTimeout(() => {
     requestAnimationFrame(() => curtain.classList.add('curtain-reveal'));
   }, 360);
+
+  window.setTimeout(() => {
+    curtain.classList.add('curtain-hidden');
+    curtain.classList.remove('curtain-cover', 'curtain-reveal');
+  }, 1450);
 };
 
 window.addEventListener('load', revealPage, { once: true });
