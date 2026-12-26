@@ -99,6 +99,7 @@ p{margin:0;line-height:1.6}
 .nav-links>a:not(.b){padding:8px 0;font-size:13px}
 .nav-links .b{grid-column:1/-1;width:100%;min-height:44px;padding:0 18px}
 .hero{padding-top:32px}
+.hero h1{font-size:clamp(36px,11vw,46px);line-height:.92}
 .hero-actions{width:100%}
 .hero-actions .b{flex:1}
 .hero-copy>p{font-size:18px}
