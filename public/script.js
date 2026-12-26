@@ -5,7 +5,7 @@ const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const curtain = document.createElement('div');
 curtain.className = 'page-curtain';
 curtain.setAttribute('aria-hidden', 'true');
-curtain.innerHTML = '<img class="curtain-brand" src="images/logo-syahira.png" alt="Syahira Car Wash & Auto Detailing"><div class="curtain-line"><span></span></div>';
+curtain.innerHTML = '<img class="curtain-brand" src="images/logo-syahira-loading.jpeg" alt="Syahira Car Wash & Auto Detailing"><div class="curtain-line"><span></span></div>';
 document.body.appendChild(curtain);
 curtain.classList.add('curtain-cover');
 
