@@ -111,8 +111,9 @@ p{margin:0;line-height:1.6}
 .social-links a{padding:18px 0;border-bottom:1px solid #333;font-weight:800;display:flex;justify-content:space-between}
 @view-transition{navigation:auto}
 @media (min-width:701px){
-.page-header h1{font-size:clamp(72px,8vw,96px)}
+.page-header h1{font-size:clamp(64px,6vw,78px)}
 .page-header>p{font-size:18px}
+.location-card h2{font-size:clamp(28px,3vw,38px)}
 }
 @media (max-width:700px){
 .nav{align-items:center;padding-top:14px;padding-bottom:14px}
